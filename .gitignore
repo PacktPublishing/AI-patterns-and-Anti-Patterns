@@ -1,0 +1,6 @@
+# Local settings with your own API key: never commit this file
+.env
+
+# Python caches
+__pycache__/
+*.pyc
