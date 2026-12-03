@@ -1,0 +1,3 @@
+# Optional. The listings run offline with the standard library only;
+# install this only to run against a real model.
+openai==3.22.1
