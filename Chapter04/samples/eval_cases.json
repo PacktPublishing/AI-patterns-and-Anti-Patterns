@@ -1,0 +1,62 @@
+[
+ {
+  "q": "How many days of annual leave do I get per year?",
+  "doc": "hr/leave-v2",
+  "answer": "depends on service"
+ },
+ {
+  "q": "What does error E-4410 at sign-in mean?",
+  "doc": "it/error-e4410",
+  "answer": "password has expired"
+ },
+ {
+  "q": "Can I take a sabbatical?",
+  "doc": "hr/sabbatical",
+  "answer": "sabbatical"
+ },
+ {
+  "q": "Can I connect from home?",
+  "doc": "it/vpn",
+  "answer": "VPN"
+ },
+ {
+  "q": "How fast is a broken laptop replaced?",
+  "doc": "it/laptops",
+  "answer": "three working days"
+ },
+ {
+  "q": "How much leave do I get when a grandparent dies?",
+  "doc": "hr/bereavement",
+  "answer": "two paid days"
+ },
+ {
+  "q": "When must I submit an expense claim?",
+  "doc": "hr/expenses",
+  "answer": "within 30 days"
+ },
+ {
+  "q": "How long is parental leave?",
+  "doc": "hr/parental",
+  "answer": "16 weeks"
+ },
+ {
+  "q": "When does the guest wifi password change?",
+  "doc": "it/guest-wifi",
+  "answer": "every Monday"
+ },
+ {
+  "q": "Why do I see error E-4402 at sign-in?",
+  "doc": "it/error-e4402",
+  "answer": "five failed attempts"
+ },
+ {
+  "q": "How do part-time staff accrue leave?",
+  "doc": "hr/part-time",
+  "answer": "pro rata"
+ },
+ {
+  "q": "How often do passwords expire?",
+  "doc": "it/passwords",
+  "answer": "90 days"
+ }
+]
