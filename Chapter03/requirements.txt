@@ -1,0 +1,2 @@
+# Chapter 3 listings use the Python 3.10+ standard library only.
+# For production PII detection, see Presidio (presidio-analyzer).
