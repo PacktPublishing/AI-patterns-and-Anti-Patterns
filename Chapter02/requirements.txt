@@ -1,0 +1,2 @@
+# Optional. The listings run offline with no dependencies; install this only to call a real model.
+openai==3.22.1

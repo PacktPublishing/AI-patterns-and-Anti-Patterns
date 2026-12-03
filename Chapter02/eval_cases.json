@@ -1,0 +1,12 @@
+[
+ {"input": "I was charged twice for order 8812", "expected": "billing"},
+ {"input": "My parcel says delivered but nothing arrived", "expected": "shipping"},
+ {"input": "I cannot reset my password", "expected": "accounts"},
+ {"input": "Refund still not showing on my card after 10 days", "expected": "billing"},
+ {"input": "Can I change the delivery address for order 4410?", "expected": "shipping"},
+ {"input": "Please close my account and delete my data", "expected": "accounts"},
+ {"input": "Invoice shows the wrong VAT number", "expected": "billing"},
+ {"input": "Courier left the box in the rain", "expected": "shipping"},
+ {"input": "Two-factor code never arrives", "expected": "accounts"},
+ {"input": "Why was I billed for a subscription I cancelled?", "expected": "billing"}
+]
