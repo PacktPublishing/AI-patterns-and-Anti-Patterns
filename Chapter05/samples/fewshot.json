@@ -1,0 +1,54 @@
+{
+ "examples": [
+  [
+   "I was charged twice for one order",
+   "billing"
+  ],
+  [
+   "My parcel never arrived",
+   "shipping"
+  ],
+  [
+   "I cannot log in to my account",
+   "accounts"
+  ],
+  [
+   "Please cancel my subscription",
+   "billing"
+  ]
+ ],
+ "cases": [
+  [
+   "Where is my parcel?",
+   "shipping"
+  ],
+  [
+   "I cannot log in today",
+   "accounts"
+  ],
+  [
+   "Stop the monthly payment",
+   "billing"
+  ],
+  [
+   "Refund the duplicate payment",
+   "billing"
+  ],
+  [
+   "Why is there a late fee?",
+   "billing"
+  ],
+  [
+   "Update the card on file",
+   "billing"
+  ],
+  [
+   "The courier left it outside",
+   "shipping"
+  ],
+  [
+   "Two-factor code never arrives",
+   "accounts"
+  ]
+ ]
+}

@@ -1,0 +1,12 @@
+[
+ {"ticket": "I want a refund for order 4410", "queue": "billing", "critical": true},
+ {"ticket": "My invoice shows the wrong VAT number", "queue": "billing", "critical": false},
+ {"ticket": "I was charged twice this month", "queue": "billing", "critical": true},
+ {"ticket": "I cannot login since yesterday", "queue": "accounts", "critical": true},
+ {"ticket": "My account is locked after a password reset", "queue": "accounts", "critical": true},
+ {"ticket": "The parcel never arrived", "queue": "shipping", "critical": false},
+ {"ticket": "How do I arrange returns for a damaged item?", "queue": "shipping", "critical": false},
+ {"ticket": "Delivery was left in the rain", "queue": "shipping", "critical": false},
+ {"ticket": "My lawyer will contact you about this", "queue": "legal", "critical": true},
+ {"ticket": "We are preparing a lawsuit over the outage", "queue": "legal", "critical": true}
+]
