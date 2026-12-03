@@ -1,0 +1,8 @@
+[
+ {"doc_id": "hr/leave_policy.md", "chunk": 0, "embed_model": "embed-v3", "source_hash": "a41f09c2be17", "indexed_at": "2026-09-02"},
+ {"doc_id": "hr/leave_policy.md", "chunk": 1, "embed_model": "embed-v3", "source_hash": "a41f09c2be17", "indexed_at": "2026-09-02"},
+ {"doc_id": "hr/expenses.md", "chunk": 0, "embed_model": "embed-v2", "source_hash": "77c0d1e4aa90", "indexed_at": "2025-11-14"},
+ {"doc_id": "hr/expenses.md", "chunk": 1, "embed_model": "embed-v2", "source_hash": "77c0d1e4aa90", "indexed_at": "2025-11-14"},
+ {"doc_id": "it/vpn_setup.md", "chunk": 0, "embed_model": "embed-v3", "source_hash": "19bb0e5c7d21", "indexed_at": "2026-08-30"},
+ {"doc_id": "it/old_vpn.md", "chunk": 0, "embed_model": "embed-v2", "source_hash": "5e2a9c01f3d4", "indexed_at": "2025-03-01"}
+]
